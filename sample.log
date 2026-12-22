@@ -1,0 +1,10 @@
+2026-12-22T20:04:11.102Z INFO  [auth-service] req_id=9f8a12 Startup complete on :8080
+2026-12-22T20:05:02.441Z INFO  [api-gateway]  req_id=9f8a44 GET /v1/orders 200 14ms
+2026-12-22T20:06:18.905Z WARN  [db-pool]      req_id=9f8b01 Connection wait time exceeded threshold (1250ms > 1000ms)
+2026-12-22T20:06:19.018Z ERROR [order-svc]    req_id=9f8b01 Failed to reserve inventory for sku=MB-409: SQLSTATE[40001] Serialization failure (deadlock detected)
+2026-12-22T20:07:03.772Z ERROR [nginx]        client=198.51.100.24 open() "/static/app.bundle.js" failed (2: No such file or directory) [0.7.9]
+2026-12-22T20:08:44.310Z ERROR [payment-worker] job_id=pay_7721 TimeoutError: Upstream gateway did not respond within 5000ms (attempt 3/3)
+  at PaymentClient.charge (/app/src/clients/payment.js:88:15)
+  at async Worker.process (/app/src/worker.js:42:9)
+2026-12-22T20:09:12.004Z CRIT  [auth-service] req_id=9f8d99 Unhandled promise rejection: JWT signing key missing from env
+2026-12-22T20:10:00.120Z INFO  [healthcheck]  GET /healthz 200 2ms
