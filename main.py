@@ -1,4 +1,3 @@
-
 with open("sample.log", "r") as file:
 
     line_count = 0
